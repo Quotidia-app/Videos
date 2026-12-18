@@ -21,6 +21,13 @@
       "duree_s": 40,
       "marque": "quotidia",
       "ajoutee": "2026-12-18"
+    },
+    "solstice-saisons": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/solstice-saisons.mp4",
+      "titre": "En hiver, la Terre est plus proche du Soleil qu’en été",
+      "duree_s": 31,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-18"
     }
   }
 }
