@@ -14,6 +14,13 @@
       "duree_s": 24,
       "marque": "quotidia",
       "ajoutee": "2026-12-18"
+    },
+    "sacre-napoleon-tableau": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/sacre-napoleon-tableau.mp4",
+      "titre": "Le Sacre de Napoléon : un tableau qui arrange un peu la vérité",
+      "duree_s": 40,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-18"
     }
   }
 }
