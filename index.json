@@ -1,4 +1,12 @@
 {
   "note": "Vidéos des cartes, sans la fin publicitaire. Écrit par Cadence (archiverCarte).",
-  "cartes": {}
+  "cartes": {
+    "retractation-14-jours": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/retractation-14-jours.mp4",
+      "titre": "14 jours pour changer d’avis sur un achat en ligne",
+      "duree_s": 28,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-18"
+    }
+  }
 }
