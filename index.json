@@ -35,6 +35,13 @@
       "duree_s": 46,
       "marque": "quotidia",
       "ajoutee": "2026-12-19"
+    },
+    "ubuntu-je-suis-parce-que-nous-sommes": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/ubuntu-je-suis-parce-que-nous-sommes.mp4",
+      "titre": "Ubuntu : « Je suis parce que nous sommes »",
+      "duree_s": 32,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-19"
     }
   }
 }
