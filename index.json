@@ -42,6 +42,13 @@
       "duree_s": 32,
       "marque": "quotidia",
       "ajoutee": "2026-12-19"
+    },
+    "troc-si-etait-mythe": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/troc-si-etait-mythe.mp4",
+      "titre": "Le troc : et si c'était un mythe ?",
+      "duree_s": 14,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-19"
     }
   }
 }
