@@ -63,6 +63,13 @@
       "duree_s": 18,
       "marque": "quotidia",
       "ajoutee": "2026-12-20"
+    },
+    "grand-voyage-oiseaux": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/grand-voyage-oiseaux.mp4",
+      "titre": "Le grand voyage des oiseaux",
+      "duree_s": 14,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-20"
     }
   }
 }
