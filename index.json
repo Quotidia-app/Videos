@@ -56,6 +56,13 @@
       "duree_s": 15,
       "marque": "quotidia",
       "ajoutee": "2026-12-19"
+    },
+    "venus-milo-star-mutilee": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/venus-milo-star-mutilee.mp4",
+      "titre": "La Vénus de Milo : une star mutilée",
+      "duree_s": 18,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-20"
     }
   }
 }
