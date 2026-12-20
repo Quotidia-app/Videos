@@ -70,6 +70,13 @@
       "duree_s": 14,
       "marque": "quotidia",
       "ajoutee": "2026-12-20"
+    },
+    "projet-secret-pigeons-pilotes-missiles": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/projet-secret-pigeons-pilotes-missiles.mp4",
+      "titre": "Le projet secret : des pigeons pilotes de missiles",
+      "duree_s": 16,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-20"
     }
   }
 }
