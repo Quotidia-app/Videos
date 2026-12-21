@@ -77,6 +77,13 @@
       "duree_s": 16,
       "marque": "quotidia",
       "ajoutee": "2026-12-20"
+    },
+    "guerre-declenchee-par-absence-deux": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/guerre-declenchee-par-absence-deux.mp4",
+      "titre": "La guerre déclenchée par une absence de deux heures",
+      "duree_s": 15,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-21"
     }
   }
 }
