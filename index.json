@@ -91,6 +91,13 @@
       "duree_s": 14,
       "marque": "quotidia",
       "ajoutee": "2026-12-21"
+    },
+    "baerle-ville-coupee-entre-belgique": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/baerle-ville-coupee-entre-belgique.mp4",
+      "titre": "Baerle : la ville coupée entre la Belgique et les Pays-Bas",
+      "duree_s": 16,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-21"
     }
   }
 }
