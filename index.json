@@ -84,6 +84,13 @@
       "duree_s": 15,
       "marque": "quotidia",
       "ajoutee": "2026-12-21"
+    },
+    "dernier-jeux-olympiques-star-mondiale": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/dernier-jeux-olympiques-star-mondiale.mp4",
+      "titre": "Dernier aux Jeux olympiques, star mondiale : l'histoire d'Eddie l'aigle",
+      "duree_s": 14,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-21"
     }
   }
 }
