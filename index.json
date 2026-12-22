@@ -105,6 +105,13 @@
       "duree_s": 22,
       "marque": "quotidia",
       "ajoutee": "2026-12-22"
+    },
+    "teranga-senegal": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/teranga-senegal.mp4",
+      "titre": "La teranga : au Sénégal, l’invité passe avant tout",
+      "duree_s": 19,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-22"
     }
   }
 }
