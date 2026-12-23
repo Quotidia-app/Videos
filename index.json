@@ -126,6 +126,13 @@
       "duree_s": 28,
       "marque": "quotidia",
       "ajoutee": "2026-12-23"
+    },
+    "jour-ou-spaghettis-ont-pousse": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/jour-ou-spaghettis-ont-pousse.mp4",
+      "titre": "Le jour où des spaghettis ont poussé sur les arbres",
+      "duree_s": 23,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-23"
     }
   }
 }
