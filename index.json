@@ -140,6 +140,13 @@
       "duree_s": 20,
       "marque": "quotidia",
       "ajoutee": "2026-12-24"
+    },
+    "the-a-la-menthe-maghreb": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/the-a-la-menthe-maghreb.mp4",
+      "titre": "Le thé à la menthe n’est arrivé au Maghreb qu’au 19e siècle",
+      "duree_s": 19,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-24"
     }
   }
 }
