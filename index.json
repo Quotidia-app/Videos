@@ -154,6 +154,13 @@
       "duree_s": 19,
       "marque": "quotidia",
       "ajoutee": "2026-12-25"
+    },
+    "canaletto-maitre-precision-venitienne": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/canaletto-maitre-precision-venitienne.mp4",
+      "titre": "Canaletto : le maître de la précision vénitienne",
+      "duree_s": 13,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-25"
     }
   }
 }
