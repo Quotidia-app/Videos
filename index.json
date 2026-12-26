@@ -161,6 +161,13 @@
       "duree_s": 13,
       "marque": "quotidia",
       "ajoutee": "2026-12-25"
+    },
+    "omotenashi-japon": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/omotenashi-japon.mp4",
+      "titre": "Omotenashi : au Japon, deviner ce dont l’autre a besoin",
+      "duree_s": 19,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-26"
     }
   }
 }
