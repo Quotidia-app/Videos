@@ -161,6 +161,13 @@
       "duree_s": 19,
       "marque": "quotidia",
       "ajoutee": "2026-12-26"
+    },
+    "long-voyage-charles-darwin": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/long-voyage-charles-darwin.mp4",
+      "titre": "Le long voyage de Charles Darwin",
+      "duree_s": 16,
+      "marque": "quotidia",
+      "ajoutee": "2026-12-31"
     }
   }
 }
