@@ -168,6 +168,13 @@
       "duree_s": 16,
       "marque": "quotidia",
       "ajoutee": "2026-12-31"
+    },
+    "dick-fosbury-saut-qui-tout": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/dick-fosbury-saut-qui-tout.mp4",
+      "titre": "Dick Fosbury : le saut qui a tout changé",
+      "duree_s": 15,
+      "marque": "quotidia",
+      "ajoutee": "2027-01-01"
     }
   }
 }
