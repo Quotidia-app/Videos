@@ -175,6 +175,13 @@
       "duree_s": 15,
       "marque": "quotidia",
       "ajoutee": "2027-01-01"
+    },
+    "portrait-cheick-modibo-diarra-astrophysique-politique": {
+      "url": "https://raw.githubusercontent.com/Quotidia-app/videos/cartes/portrait-cheick-modibo-diarra-astrophysique-politique.mp4",
+      "titre": "Cheick Modibo Diarra : de l'astrophysique à la politique malienne",
+      "duree_s": 12,
+      "marque": "quotidia",
+      "ajoutee": "2027-01-02"
     }
   }
 }
